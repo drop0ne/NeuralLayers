@@ -1,5 +1,11 @@
 # NeuralLayers 0.1.0
 
+**Copyright © 2026 Jacob Dougherty. All rights reserved.**
+
+This code is public for researchers and testers. For licensing and permissions,
+contact [drop0ne@outlook.com](mailto:drop0ne@outlook.com). I’m open to fair,
+good-faith proposals. [Read the full notice](LICENSE).
+
 NeuralLayers provides dense affine transforms, three activations, mean softmax cross-entropy and embedding lookup with their backward passes. C11, C++17 and Python 3.9+ implementations are independent, use their language's standard library and run offline. Each call computes a result without retaining model parameters or training state.
 
 ## Shape and gradient conventions
